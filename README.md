@@ -1,4 +1,4 @@
-# Hi, I'm Khalil Ben Maati 👋
+# Hi, I'm Khalil Ben Maati 
 
 ### Software & Data Engineer — Fintech | AI Systems | Problem Solving
 
@@ -10,16 +10,16 @@ I believe that in an AI-powered world, the scarce skills aren't the models thems
 
 ### 🔭 What I do
 
-- **Data engineering** — end-to-end pipelines that scrape, parse, clean, and structure real-world data (PDFs, APIs, legacy systems) into something usable.
-- **Machine learning & AI** — predictive modeling, recommendation engines, and Retrieval-Augmented Generation (RAG) systems built to ship, not just to demo.
-- **Full-stack development** — React / Next.js front ends on Django / .NET back ends, delivered as complete, deployed products.
-- **Fintech** — quantitative finance logic (Modern Portfolio Theory, Sharpe Ratio, Monte Carlo, ESG screening) translated into working software.
+- **Data engineering**  end-to-end pipelines that scrape, parse, clean, and structure real-world data (PDFs, APIs, legacy systems) into something usable.
+- **Machine learning & AI**  predictive modeling, recommendation engines, and Retrieval-Augmented Generation (RAG) systems built to ship, not just to demo.
+- **Full-stack development**  React / Next.js front ends on Django / .NET back ends, delivered as complete, deployed products.
+- **Fintech**  quantitative finance logic (Modern Portfolio Theory, Sharpe Ratio, Monte Carlo, ESG screening) translated into working software.
 
 ---
 
 ### 🚀 Selected work
 
-**Investment Portfolio Optimization Platform** — *Arab Tunisian Bank*
+**Investment Portfolio Optimization Platform**  *Arab Tunisian Bank*
 An end-to-end fintech platform built during my final-year internship. A data pipeline parsed 400+ financial reports into a clean multi-year dataset, feeding supervised regression models and a portfolio recommendation engine grounded in Modern Portfolio Theory, plus a RAG-based investment assistant. *Award-winning project, highest grade in cohort.*
 
 **Options Flow & VIX Sentiment Analytics**
